@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chaouki Bayoudhi · ISG Tunis</title>
+  <meta name="description" content="Chaouki Bayoudhi: Computer Science Teacher at ISG Tunis (University of Tunis) since 2003. Research in supply-chain scheduling optimization at SMART Lab. Secure software and applied AI." />
+  <meta name="author" content="Chaouki Bayoudhi" />
+  <link rel="canonical" href="https://chaoukibayoudhi.github.io/" />
+  <meta name="theme-color" content="#0A1C2E" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Chaouki Bayoudhi · ISG Tunis" />
+  <meta property="og:description" content="Computer Science Teacher at ISG Tunis since 2003 · Research in supply-chain scheduling optimization (SMART Lab) · Secure software & applied AI" />
+  <meta property="og:url" content="https://chaoukibayoudhi.github.io/" />
+  <meta property="og:image" content="https://chaoukibayoudhi.github.io/assets/og-banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1C2E'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23F5F7FA'%3ECB%3C/text%3E%3Crect x='20' y='48' width='24' height='3' rx='1.5' fill='%23E4A11B'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Chaouki Bayoudhi",
+    "jobTitle": "Computer Science Teacher",
+    "worksFor": {
+      "@type": "CollegeOrUniversity",
+      "name": "Institut Supérieur de Gestion de Tunis (ISG Tunis), University of Tunis"
+    },
+    "affiliation": { "@type": "Organization", "name": "SMART Lab, ISG Tunis" },
+    "email": "mailto:chaouki.bayoudhi@isg.u-tunis.tn",
+    "url": "https://chaoukibayoudhi.github.io/",
+    "image": "https://avatars.githubusercontent.com/u/41877049?v=4",
+    "sameAs": [
+      "https://orcid.org/0009-0002-9559-7438",
+      "https://github.com/ChaoukiBayoudhi",
+      "https://www.linkedin.com/in/chaouki-bayoudhi-91a28319/",
+      "https://utunis.rnu.tn/en/teachers/4486/chaouki-bayoudhi",
+      "https://www.youtube.com/user/chawchaw13"
+    ],
+    "knowsAbout": ["Operations Research", "Supply-Chain Scheduling", "Optimization", "Secure Software Engineering", "Applied AI", "Computer Science Education"]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --surface: #ffffff;
+      --surface-2: #f1f4f8;
+      --text: #0f172a;
+      --muted: #475569;
+      --faint: #64748b;
+      --border: #e2e8f0;
+      --navy-0: #0A1C2E;
+      --navy-1: #0F2B45;
+      --teal: #1B7F79;
+      --teal-ink: #0f6b66;
+      --teal-soft: #e7f5f3;
+      --teal-light: #8FD3CC;
+      --amber: #E4A11B;
+      --amber-ink: #9a6a07;
+      --amber-soft: #fdf4e1;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, .05);
+      --shadow-md: 0 12px 32px -12px rgba(15, 23, 42, .18);
+      --radius: 16px;
+      --nav-bg: rgba(247, 248, 250, .8);
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #07131f; --surface: #0d1f31; --surface-2: #11283e; --text: #eef2f7; --muted: #b6c3d1; --faint: #8a9bb0;
+        --border: #1b324a; --teal-ink: #5fc4bb; --teal-soft: rgba(27,127,121,.18); --amber-ink: #f0bd55; --amber-soft: rgba(228,161,27,.14);
+        --shadow-sm: 0 1px 2px rgba(0,0,0,.3); --shadow-md: 0 16px 36px -14px rgba(0,0,0,.6); --nav-bg: rgba(7,19,31,.78); color-scheme: dark;
+      }
+    }
+    :root[data-theme="dark"] {
+      --bg: #07131f; --surface: #0d1f31; --surface-2: #11283e; --text: #eef2f7; --muted: #b6c3d1; --faint: #8a9bb0;
+      --border: #1b324a; --teal-ink: #5fc4bb; --teal-soft: rgba(27,127,121,.18); --amber-ink: #f0bd55; --amber-soft: rgba(228,161,27,.14);
+      --shadow-sm: 0 1px 2px rgba(0,0,0,.3); --shadow-md: 0 16px 36px -14px rgba(0,0,0,.6); --nav-bg: rgba(7,19,31,.78); color-scheme: dark;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65; -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--teal-ink); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    :focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; border-radius: 6px; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    .skip { position: absolute; left: -999px; top: 8px; background: var(--surface); padding: 8px 12px; border-radius: 8px; z-index: 100; }
+    .skip:focus { left: 16px; }
+
+    /* ---------- nav ---------- */
+    .nav { position: sticky; top: 0; z-index: 50; background: var(--nav-bg); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
+    .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 650; letter-spacing: -.01em; }
+    .brand:hover { text-decoration: none; }
+    .brand-mark { width: 30px; height: 30px; border-radius: 9px; background: var(--navy-0); color: #F5F7FA; display: grid; place-items: center; font-family: "Instrument Serif", Georgia, serif; font-size: 16px; position: relative; }
+    .brand-mark::after { content: ""; position: absolute; bottom: 5px; left: 9px; right: 9px; height: 2px; border-radius: 2px; background: var(--amber); }
+    .nav-links { display: flex; align-items: center; gap: 4px; }
+    .nav-links a { color: var(--muted); font-size: .9rem; font-weight: 500; padding: 6px 12px; border-radius: 999px; }
+    .nav-links a:hover { color: var(--text); background: var(--surface-2); text-decoration: none; }
+    .theme-btn { margin-left: 6px; width: 36px; height: 36px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--muted); display: inline-grid; place-items: center; cursor: pointer; }
+    .theme-btn:hover { color: var(--text); border-color: var(--teal); }
+    .theme-btn svg { width: 17px; height: 17px; }
+
+    /* ---------- hero ---------- */
+    .hero { position: relative; overflow: hidden; color: #F5F7FA; background: linear-gradient(135deg, var(--navy-0), var(--navy-1)); }
+    .hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(600px 340px at 72% 40%, rgba(27,127,121,.38), transparent 70%); pointer-events: none; }
+    .hero::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(245,247,250,.07) 1px, transparent 1px); background-size: 24px 24px; pointer-events: none; }
+    .hero-net { position: absolute; right: -150px; top: 50%; transform: translateY(-50%); width: 560px; max-width: 60%; opacity: .75; pointer-events: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 35%); mask-image: linear-gradient(90deg, transparent, #000 35%); }
+    .hero .wrap { position: relative; z-index: 1; padding-top: 72px; padding-bottom: 76px; display: grid; grid-template-columns: auto 1fr; gap: 40px; align-items: center; }
+    .avatar { width: 168px; height: 168px; border-radius: 50%; padding: 5px; background: linear-gradient(145deg, var(--amber), var(--teal) 60%, var(--teal-light)); box-shadow: 0 20px 40px -18px rgba(0,0,0,.6); flex-shrink: 0; }
+    .avatar img, .avatar span { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; background: var(--navy-1); border: 4px solid var(--navy-0); }
+    .avatar span { display: none; place-items: center; font-family: "Instrument Serif", Georgia, serif; font-size: 3.2rem; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--amber); margin-bottom: 14px; }
+    .eyebrow::before { content: ""; width: 26px; height: 2px; background: var(--amber); border-radius: 2px; }
+    h1 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: clamp(2.6rem, 6vw, 4.1rem); line-height: 1.02; letter-spacing: -.015em; margin: 0 0 14px; }
+    .roles { list-style: none; margin: 0 0 26px; padding: 0; display: grid; gap: 6px; color: #c9d6e3; font-size: 1.04rem; }
+    .roles li { display: flex; gap: 10px; align-items: baseline; }
+    .roles li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--teal-light); flex-shrink: 0; transform: translateY(-2px); }
+    .roles strong { color: #F5F7FA; font-weight: 600; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .pill { display: inline-flex; align-items: center; gap: 8px; padding: 9px 15px; border-radius: 999px; font-size: .88rem; font-weight: 500; color: #e8eef5; background: rgba(245,247,250,.07); border: 1px solid rgba(245,247,250,.16); transition: transform .15s ease, background .15s ease, border-color .15s ease; }
+    .pill:hover { text-decoration: none; transform: translateY(-1px); background: rgba(245,247,250,.13); border-color: rgba(143,211,204,.55); }
+    .pill.solid { background: var(--amber); border-color: var(--amber); color: #1d1404; font-weight: 600; }
+    .pill.solid:hover { background: #efb43a; }
+    .pill svg { width: 16px; height: 16px; flex-shrink: 0; }
+    .pill[hidden] { display: none; }
+
+    .stats { position: relative; z-index: 2; margin-top: -34px; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-md); overflow: hidden; }
+    .stat { padding: 20px 22px; border-right: 1px solid var(--border); }
+    .stat:last-child { border-right: 0; }
+    .stat b { display: block; font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 2rem; line-height: 1.1; color: var(--text); }
+    .stat span { font-size: .84rem; color: var(--faint); }
+
+    /* ---------- sections ---------- */
+    main { padding-bottom: 40px; }
+    section { padding-top: 76px; scroll-margin-top: 60px; }
+    .sec-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 26px; }
+    .kicker { font-family: "JetBrains Mono", monospace; font-size: .76rem; color: var(--teal-ink); letter-spacing: .06em; text-transform: uppercase; margin-bottom: 6px; }
+    h2 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: clamp(2rem, 4vw, 2.6rem); line-height: 1.1; margin: 0; letter-spacing: -.01em; }
+    .sec-note { font-size: .88rem; color: var(--faint); max-width: 360px; text-align: right; }
+    .lead { font-size: 1.12rem; color: var(--muted); max-width: 760px; margin: 0; }
+    .lead strong { color: var(--text); font-weight: 600; }
+
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow-sm); transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease; }
+    .card:hover { border-color: color-mix(in srgb, var(--teal) 45%, var(--border)); box-shadow: var(--shadow-md); }
+    .grid { display: grid; gap: 18px; }
+    .g2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .g3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+    .about-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 18px; align-items: start; }
+    .about-text p { margin: 0 0 14px; color: var(--muted); }
+    .about-text p:last-child { margin-bottom: 0; }
+    .about-text strong { color: var(--text); font-weight: 600; }
+    .facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+    .facts li { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; font-size: .94rem; color: var(--muted); }
+    .facts b { display: block; color: var(--text); font-weight: 600; }
+    .ico { width: 34px; height: 34px; border-radius: 10px; background: var(--teal-soft); color: var(--teal-ink); display: grid; place-items: center; }
+    .ico svg { width: 17px; height: 17px; }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .tag { font-size: .84rem; font-weight: 500; padding: 6px 13px; border-radius: 999px; background: var(--teal-soft); color: var(--teal-ink); }
+    .tag.amber { background: var(--amber-soft); color: var(--amber-ink); }
+
+    .pub { display: grid; grid-template-columns: 4px 1fr; gap: 0 22px; padding: 28px; }
+    .pub::before { content: ""; grid-row: 1 / span 5; border-radius: 4px; background: linear-gradient(var(--amber), var(--teal)); }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .badge { font-family: "JetBrains Mono", monospace; font-size: .72rem; font-weight: 500; padding: 4px 9px; border-radius: 7px; background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
+    .badge.open { background: var(--teal-soft); color: var(--teal-ink); border-color: transparent; }
+    .pub h3 { font-size: 1.14rem; font-weight: 600; line-height: 1.45; margin: 0 0 8px; }
+    .authors { margin: 0 0 4px; color: var(--muted); font-size: .95rem; }
+    .authors strong { color: var(--text); font-weight: 600; }
+    .venue { margin: 0 0 18px; color: var(--faint); font-size: .88rem; }
+    .venue code { font-family: "JetBrains Mono", monospace; font-size: .82rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn { display: inline-flex; align-items: center; gap: 7px; font: inherit; font-size: .84rem; font-weight: 500; padding: 7px 13px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); cursor: pointer; transition: all .15s ease; }
+    .btn:hover { text-decoration: none; border-color: var(--teal); color: var(--teal-ink); background: var(--teal-soft); }
+    .btn svg { width: 15px; height: 15px; }
+
+    .project { display: flex; flex-direction: column; }
+    .project-top { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .p-ico { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--navy-0); color: var(--teal-light); flex-shrink: 0; }
+    .p-ico svg { width: 20px; height: 20px; }
+    .project h3 { font-size: 1.04rem; font-weight: 600; margin: 0; line-height: 1.3; }
+    .project h3 a { color: var(--text); }
+    .project .tagline { font-size: .8rem; color: var(--faint); }
+    .project p { color: var(--muted); font-size: .93rem; margin: 0 0 16px; flex: 1; }
+    .stack { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip { font-family: "JetBrains Mono", monospace; font-size: .72rem; padding: 3px 8px; border-radius: 6px; background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
+    .more-link { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: .92rem; margin-top: 18px; }
+
+    .timeline { display: grid; gap: 18px; }
+    .t-item { display: grid; grid-template-columns: 190px 1fr; gap: 24px; }
+    .t-when { font-family: "JetBrains Mono", monospace; font-size: .8rem; color: var(--teal-ink); padding-top: 4px; }
+    .t-when small { display: block; color: var(--faint); font-family: "Inter", sans-serif; font-size: .82rem; margin-top: 4px; }
+    .t-item h3 { margin: 0 0 4px; font-size: 1.06rem; font-weight: 600; }
+    .t-item .org { color: var(--faint); font-size: .88rem; margin-bottom: 10px; }
+    .t-item ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: .93rem; }
+    .t-item li { margin-bottom: 4px; }
+
+    .contact { margin-top: 76px; border: 1px solid var(--border); border-radius: 22px; padding: 44px; color: #F5F7FA; background: linear-gradient(135deg, var(--navy-0), var(--navy-1)); position: relative; overflow: hidden; display: grid; grid-template-columns: 1.3fr 1fr; gap: 28px; align-items: center; }
+    .contact::before { content: ""; position: absolute; inset: 0; background: radial-gradient(420px 260px at 90% 20%, rgba(27,127,121,.4), transparent 70%); pointer-events: none; }
+    .contact > * { position: relative; }
+    .contact h2 { color: #F5F7FA; margin-bottom: 10px; }
+    .contact p { color: #c9d6e3; margin: 0; }
+    .contact ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    .contact li { color: #c9d6e3; font-size: .94rem; display: flex; gap: 10px; align-items: baseline; }
+    .contact li::before { content: "→"; color: var(--amber); }
+    .contact .links { margin-top: 22px; }
+
+    footer { padding: 34px 0 44px; color: var(--faint); font-size: .86rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid var(--border); padding-top: 26px; }
+
+    .toast { position: fixed; bottom: 22px; left: 50%; transform: translate(-50%, 12px); background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-size: .88rem; font-weight: 500; opacity: 0; pointer-events: none; transition: all .2s ease; z-index: 100; }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+    .no-js .reveal { opacity: 1; transform: none; }
+
+    @media (max-width: 900px) {
+      .g3 { grid-template-columns: 1fr 1fr; }
+      .about-grid { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .stat:nth-child(2) { border-right: 0; }
+      .stat:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
+      .contact { grid-template-columns: 1fr; padding: 34px 28px; }
+    }
+    @media (max-width: 720px) {
+      .wrap { padding: 0 16px; }
+      .nav-links a { display: none; }
+      .hero .wrap { grid-template-columns: 1fr; text-align: left; padding-top: 48px; padding-bottom: 64px; gap: 26px; }
+      .avatar { width: 120px; height: 120px; }
+      .hero-net { opacity: .35; max-width: 100%; right: -160px; }
+      .g2, .g3 { grid-template-columns: 1fr; }
+      .t-item { grid-template-columns: 1fr; gap: 6px; }
+      .sec-head { flex-direction: column; align-items: start; }
+      .sec-note { text-align: left; }
+      .pub { padding: 22px; gap: 0 16px; }
+      section { padding-top: 60px; }
+    }
+  </style>
+</head>
+<body class="no-js">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <nav class="nav" aria-label="Main">
+    <div class="wrap">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">CB</span>Chaouki Bayoudhi</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <svg class="hero-net" viewBox="0 0 560 360" aria-hidden="true">
+      <g fill="none" stroke="#4FA3A5" stroke-opacity=".45" stroke-width="1.4">
+        <path d="M30 70 C110 70 110 110 190 110 S270 90 350 90 S430 50 510 50"/>
+        <path d="M30 250 C110 250 110 200 190 200 S270 230 350 230 S430 260 510 260"/>
+        <path d="M30 310 C110 310 110 270 190 270 S270 230 350 230"/>
+        <path d="M190 110 C270 110 270 160 350 160 S430 110 510 110"/>
+        <path d="M30 150 C110 150 110 200 190 200"/>
+        <path d="M350 160 C430 160 430 50 510 50"/>
+      </g>
+      <path d="M30 150 C110 150 110 190 190 190 S270 160 350 160 S430 185 510 185" fill="none" stroke="#E4A11B" stroke-width="2.6"/>
+      <g fill="#0A1C2E" stroke="#8FD3CC" stroke-width="1.6">
+        <circle cx="30" cy="70" r="5"/><circle cx="30" cy="250" r="5"/><circle cx="30" cy="310" r="5"/>
+        <circle cx="190" cy="110" r="5"/><circle cx="190" cy="270" r="5"/>
+        <circle cx="350" cy="90" r="5"/><circle cx="350" cy="230" r="5"/>
+        <circle cx="510" cy="50" r="5"/><circle cx="510" cy="110" r="5"/><circle cx="510" cy="260" r="5"/>
+      </g>
+      <g fill="#E4A11B"><circle cx="30" cy="150" r="6.5"/><circle cx="190" cy="190" r="6.5"/><circle cx="350" cy="160" r="6.5"/><circle cx="510" cy="185" r="6.5"/></g>
+    </svg>
+
+    <div class="wrap">
+      <div class="avatar">
+        <img src="https://avatars.githubusercontent.com/u/41877049?v=4" alt="Portrait of Chaouki Bayoudhi" width="158" height="158"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+        <span aria-hidden="true">CB</span>
+      </div>
+      <div>
+        <div class="eyebrow">ISG Tunis · University of Tunis</div>
+        <h1>Chaouki Bayoudhi</h1>
+        <ul class="roles">
+          <li><span><strong>Computer Science Teacher</strong> at ISG Tunis since 2003</span></li>
+          <li><span>Research in <strong>supply-chain scheduling optimization</strong> · SMART Lab</span></li>
+          <li><span>Secure software engineering &amp; applied AI</span></li>
+        </ul>
+        <div class="links">
+          <a id="scholarLink" class="pill solid" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm0 13.73L5.47 13.1 4 13.9v3.6C4 19.43 7.58 21 12 21s8-1.57 8-3.5v-3.6l-1.47-.8L12 16.73z"/></svg>
+            Google Scholar
+          </a>
+          <a id="orcidLink" class="pill solid" href="https://orcid.org/0009-0002-9559-7438" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM8.3 7.3a.95.95 0 1 1 0 1.9.95.95 0 0 1 0-1.9zM7.6 10.2h1.4v6.6H7.6v-6.6zm3.1 0h2.6c2.5 0 3.7 1.7 3.7 3.3 0 1.8-1.4 3.3-3.7 3.3h-2.6v-6.6zm1.4 1.3v4h1.1c1.6 0 2.4-1 2.4-2 0-1.1-.7-2-2.3-2h-1.2z"/></svg>
+            ORCID
+          </a>
+          <a class="pill" href="https://github.com/ChaoukiBayoudhi" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg>
+            GitHub
+          </a>
+          <a class="pill" href="https://www.linkedin.com/in/chaouki-bayoudhi-91a28319/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            LinkedIn
+          </a>
+          <a class="pill" href="https://utunis.rnu.tn/en/teachers/4486/chaouki-bayoudhi" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6"/></svg>
+            University of Tunis
+          </a>
+          <a class="pill" href="mailto:chaouki.bayoudhi@isg.u-tunis.tn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            Email
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="stats wrap" aria-label="At a glance">
+    <div class="stats-grid">
+      <div class="stat"><b>2003</b><span>teaching at ISG Tunis</span></div>
+      <div class="stat"><b>230+</b><span>public GitHub repositories</span></div>
+      <div class="stat"><b>3</b><span>institutions taught at</span></div>
+      <div class="stat"><b>CTF</b><span>organizer · Securinets ISG</span></div>
+    </div>
+  </div>
+
+  <main id="main" class="wrap">
+    <section id="about" class="reveal">
+      <div class="sec-head">
+        <div><div class="kicker">01 · About</div><h2>Teaching, research and open code</h2></div>
+      </div>
+      <div class="about-grid">
+        <div class="card about-text">
+          <p>I have taught computer science at the <strong>Higher Institute of Management of Tunis (ISG Tunis)</strong>, University of Tunis, since 2003. My courses cover Python, web and API development, software architecture, databases, secure programming and AI applied to finance and insurance.</p>
+          <p>Since 2025 I have also been doing research at the <strong>SMART Lab</strong> (ISG Tunis), in operations research, on supply-chain scheduling.</p>
+          <p>I build software mostly in the open. The reference systems and course labs I write for students live on GitHub, documented so that students can run them, read them and question them.</p>
+        </div>
+        <div class="card">
+          <ul class="facts">
+            <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><span><b>ISG Tunis</b>Computer Science Teacher · since 2003, permanent faculty since 2018</span></li>
+            <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="9" cy="18" r="2.5"/><path d="M8.2 7.2 15.6 7.8M7 8.3l1.5 7.3M16.6 10l-5.8 6.3"/></svg></span><span><b>SMART Lab</b>Research in operations research · since 2025</span></li>
+            <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b>Secure software</b>Secure programming course, CTF competitions with Securinets ISG</span></li>
+            <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span><span><b>Languages</b>Arabic (native) · French · English</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="reveal">
+      <div class="sec-head">
+        <div><div class="kicker">02 · Research</div><h2>Research &amp; publications</h2></div>
+        <p class="sec-note">Indexed on ORCID, DBLP and Zenodo</p>
+      </div>
+      <p class="lead">Research at the <strong>SMART Lab</strong>, ISG Tunis, in operations research, on <strong>supply-chain scheduling</strong>.</p>
+      <div class="tags" aria-label="Research interests">
+        <span class="tag">Operations research</span>
+        <span class="tag">Supply-chain scheduling</span>
+        <span class="tag">Optimization</span>
+        <span class="tag amber">Secure AI-assisted software engineering</span>
+      </div>
+
+      <article class="card pub" style="margin-top: 26px;">
+        <div>
+          <div class="badges">
+            <span class="badge">2026</span>
+            <span class="badge">Dataset · replication package</span>
+            <span class="badge open">Open access · CC BY 4.0</span>
+          </div>
+          <h3>Replication package for “From Silos to Synchronisation: A Critical Systematic Review of Integrated Procurement–Production–Distribution Scheduling (IPPDS) in the Era of Sustainable Resilience (2010–2026)”</h3>
+          <p class="authors"><strong>Chaouki Bayoudhi</strong>, Meriem Ennigrou, Lamjed Ben Said</p>
+          <p class="venue">Zenodo, 18 May 2026 · DOI <code>10.5281/zenodo.20265349</code> · indexed in DBLP</p>
+          <div class="actions">
+            <a class="btn" href="https://doi.org/10.5281/zenodo.20265349" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7M10 14 21 3M21 14v7H3V3h7"/></svg>DOI · Zenodo</a>
+            <a class="btn" href="https://dblp.org/rec/data/12/BayoudhiES26.html" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"/></svg>DBLP record</a>
+            <button class="btn" type="button" id="copyBibtexBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>Copy BibTeX</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="projects" class="reveal">
+      <div class="sec-head">
+        <div><div class="kicker">03 · Projects</div><h2>Open-source reference systems</h2></div>
+        <p class="sec-note">Built for teaching and experimentation, not commercial products</p>
+      </div>
+      <div class="grid g3">
+        <article class="card project">
+          <div class="project-top">
+            <span class="p-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+            <div><h3><a href="https://github.com/ChaoukiBayoudhi/secure_ecommerce_project_in_Django" target="_blank" rel="noopener noreferrer">Secure E-Commerce</a></h3><span class="tagline">Secure Programming course · ISG Tunis</span></div>
+          </div>
+          <p>A Django REST API with an <a href="https://github.com/ChaoukiBayoudhi/secure-ecommerce-angular-client" target="_blank" rel="noopener noreferrer">Angular 21 web client</a> and a <a href="https://github.com/ChaoukiBayoudhi/secure_ecommerce_flutter" target="_blank" rel="noopener noreferrer">Flutter mobile client</a>: JWT with refresh rotation, TOTP multi-factor authentication, WebAuthn, rate limiting and audit logging.</p>
+          <div class="stack"><span class="chip">Django REST</span><span class="chip">Angular 21</span><span class="chip">Flutter</span><span class="chip">JWT · MFA · WebAuthn</span></div>
+        </article>
+
+        <article class="card project">
+          <div class="project-top">
+            <span class="p-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="14" height="11" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 15.5h6"/></svg></span>
+            <div><h3><a href="https://github.com/ChaoukiBayoudhi/ai-agent-lab" target="_blank" rel="noopener noreferrer">AI Agent Lab</a></h3><span class="tagline">Teaching lab · agentic AI</span></div>
+          </div>
+          <p>A Django lab where an orchestrator routes requests to specialised agents that call tools through Model Context Protocol (MCP) servers and delegate to each other through an agent-to-agent (A2A) layer, covered by a pytest suite.</p>
+          <div class="stack"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">MCP</span><span class="chip">A2A</span><span class="chip">pytest</span></div>
+        </article>
+
+        <article class="card project">
+          <div class="project-top">
+            <span class="p-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7l9 5 9-5-9-5z"/><path d="m3 12 9 5 9-5M3 17l9 5 9-5"/></svg></span>
+            <div><h3><a href="https://github.com/ChaoukiBayoudhi/tunisovereign-ds2-starter-template" target="_blank" rel="noopener noreferrer">TuniSovereign capstone template</a></h3><span class="tagline">Capstone · 3rd-year BI &amp; BIS · 2026–27</span></div>
+          </div>
+          <p>An MIT-licensed starter template for the course “AI Engineering and Software Architecture in the Era of AI and AI Agents”: one six-layer architecture that groups apply to eight Tunisian public-interest tracks.</p>
+          <div class="stack"><span class="chip">Django 6</span><span class="chip">REST · GraphQL · gRPC</span><span class="chip">LangGraph</span><span class="chip">FastMCP</span><span class="chip">Solidity</span></div>
+        </article>
+      </div>
+      <a class="more-link" href="https://github.com/ChaoukiBayoudhi?tab=repositories" target="_blank" rel="noopener noreferrer">Browse all course labs and examples on GitHub →</a>
+    </section>
+
+    <section id="teaching" class="reveal">
+      <div class="sec-head">
+        <div><div class="kicker">04 · Teaching</div><h2>Teaching</h2></div>
+        <p class="sec-note">I also supervise final-year student projects at ISG Tunis and Université Sesame</p>
+      </div>
+      <div class="timeline">
+        <div class="card t-item">
+          <div class="t-when">2003 – present<small>Full-time · Le Bardo</small></div>
+          <div>
+            <h3>Computer Science Teacher</h3>
+            <div class="org">ISG Tunis, University of Tunis</div>
+            <ul>
+              <li>Python, web and API development and software architecture (Django, REST, GraphQL, WebSockets)</li>
+              <li>Databases; secure programming and development</li>
+              <li>AI for financial engineering, risk management, and insurance and actuarial science</li>
+              <li>AI engineering and software architecture in the era of AI agents (3rd-year BI and BIS)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card t-item">
+          <div class="t-when">2019 – present<small>Adjunct lecturer</small></div>
+          <div>
+            <h3>Software development</h3>
+            <div class="org">Université Sesame</div>
+            <ul>
+              <li>Java programming and backend development, including REST API design with PostgreSQL</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card t-item">
+          <div class="t-when">2019 – 2024<small>Adjunct teacher</small></div>
+          <div>
+            <h3>Full-stack and mobile development</h3>
+            <div class="org">Esprit School of Business</div>
+            <ul>
+              <li>Full-stack web development (Angular, REST APIs) and software architecture</li>
+              <li>Java with Spring Boot and Maven; Flutter mobile development</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact reveal">
+      <div>
+        <div class="kicker" style="color: var(--amber);">05 · Contact</div>
+        <h2>Let’s talk</h2>
+        <p>I am happy to hear from colleagues and students about any of these:</p>
+        <div class="links">
+          <a class="pill solid" href="mailto:chaouki.bayoudhi@isg.u-tunis.tn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            chaouki.bayoudhi@isg.u-tunis.tn
+          </a>
+          <a class="pill" href="https://www.youtube.com/user/chawchaw13" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.4 3.1-5.4 3.1z"/></svg>
+            YouTube
+          </a>
+        </div>
+      </div>
+      <ul>
+        <li>Research collaboration on supply-chain scheduling and optimization</li>
+        <li>Teaching secure programming and AI-assisted development</li>
+        <li>Joint student projects, workshops or guest sessions on secure APIs and AI agents</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Chaouki Bayoudhi · Tunis, Tunisia</span>
+      <span><a href="https://github.com/ChaoukiBayoudhi/ChaoukiBayoudhi.github.io" target="_blank" rel="noopener noreferrer">Source on GitHub</a></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // Google Scholar: paste your profile URL between the quotes once the profile exists.
+    // Example: "https://scholar.google.com/citations?user=XXXXXXXXXXXX"
+    // The Google Scholar button stays hidden while this is empty.
+    const GOOGLE_SCHOLAR_URL = "";
+
+    document.body.classList.remove("no-js");
+
+    if (GOOGLE_SCHOLAR_URL) {
+      const s = document.getElementById("scholarLink");
+      s.href = GOOGLE_SCHOLAR_URL;
+      s.hidden = false;
+      document.getElementById("orcidLink").classList.remove("solid");
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Theme: follows the system setting until the visitor picks one.
+    const root = document.documentElement;
+    const icon = document.getElementById("themeIcon");
+    const SUN = '<circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>';
+    const MOON = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+    const store = {
+      get() { try { return localStorage.getItem("theme"); } catch (e) { return null; } },
+      set(v) { try { localStorage.setItem("theme", v); } catch (e) {} }
+    };
+    const systemDark = () => window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const current = () => root.getAttribute("data-theme") || (systemDark() ? "dark" : "light");
+    function applyTheme(t) { root.setAttribute("data-theme", t); icon.innerHTML = t === "dark" ? SUN : MOON; }
+    const saved = store.get();
+    if (saved === "dark" || saved === "light") applyTheme(saved); else icon.innerHTML = systemDark() ? SUN : MOON;
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const next = current() === "dark" ? "light" : "dark";
+      applyTheme(next); store.set(next);
+    });
+
+    // Reveal sections on scroll.
+    const items = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+      }, { threshold: 0.08 });
+      items.forEach((el) => io.observe(el));
+    } else {
+      items.forEach((el) => el.classList.add("in"));
+    }
+
+    // BibTeX copy (with a fallback for browsers that block the Clipboard API).
+    const bibtex = `@dataset{bayoudhi2026ippds,
+  author    = {Bayoudhi, Chaouki and Ennigrou, Meriem and Ben Said, Lamjed},
+  title     = {Replication package for "From Silos to Synchronisation: A Critical Systematic Review of Integrated Procurement-Production-Distribution Scheduling (IPPDS) in the Era of Sustainable Resilience (2010-2026)"},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.20265349},
+  url       = {https://doi.org/10.5281/zenodo.20265349}
+}`;
+    const toast = document.getElementById("toast");
+    function showToast(msg) { toast.textContent = msg; toast.classList.add("show"); setTimeout(() => toast.classList.remove("show"), 2200); }
+    document.getElementById("copyBibtexBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(bibtex);
+        showToast("BibTeX copied");
+      } catch (e) {
+        const ta = document.createElement("textarea");
+        ta.value = bibtex; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select();
+        let ok = false; try { ok = document.execCommand("copy"); } catch (err) {}
+        document.body.removeChild(ta);
+        showToast(ok ? "BibTeX copied" : "Copy failed: select the text manually");
+      }
+    });
+  </script>
+</body>
+</html>
